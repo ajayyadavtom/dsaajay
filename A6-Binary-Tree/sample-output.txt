@@ -1,0 +1,41 @@
+
+----- BINARY TREE MENU -----
+1. Create Binary Tree
+2. Display Preorder Traversal
+3. Display Inorder Traversal
+4. Display Postorder Traversal
+5. Exit
+Enter your choice: Enter number of elements: Enter 5 elements (level order):
+Binary tree created.
+
+----- BINARY TREE MENU -----
+1. Create Binary Tree
+2. Display Preorder Traversal
+3. Display Inorder Traversal
+4. Display Postorder Traversal
+5. Exit
+Enter your choice: Preorder: 1 2 4 5 3 
+
+----- BINARY TREE MENU -----
+1. Create Binary Tree
+2. Display Preorder Traversal
+3. Display Inorder Traversal
+4. Display Postorder Traversal
+5. Exit
+Enter your choice: Inorder: 4 2 5 1 3 
+
+----- BINARY TREE MENU -----
+1. Create Binary Tree
+2. Display Preorder Traversal
+3. Display Inorder Traversal
+4. Display Postorder Traversal
+5. Exit
+Enter your choice: Postorder: 4 5 2 3 1 
+
+----- BINARY TREE MENU -----
+1. Create Binary Tree
+2. Display Preorder Traversal
+3. Display Inorder Traversal
+4. Display Postorder Traversal
+5. Exit
+Enter your choice: Exiting program.
