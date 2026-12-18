@@ -1,0 +1,26 @@
+
+----- MACHINE PARTS REPOSITORY MENU -----
+1. Add New Part
+2. Remove a Part (by Part Number / Model Number)
+3. Search Part (by Part Number / Model Number)
+4. Exit
+Enter your choice: Enter Part Number: Enter Part Name: Enter Model Number: Enter Description: Part added successfully.
+
+----- MACHINE PARTS REPOSITORY MENU -----
+1. Add New Part
+2. Remove a Part (by Part Number / Model Number)
+3. Search Part (by Part Number / Model Number)
+4. Exit
+Enter your choice: Search by: 1.Part Number  2.Model Number
+Enter choice: Enter value to search: Part Found:
+Part Number : P101
+Part Name   : Gear
+Model Number: M20
+Description : Steel gear
+
+----- MACHINE PARTS REPOSITORY MENU -----
+1. Add New Part
+2. Remove a Part (by Part Number / Model Number)
+3. Search Part (by Part Number / Model Number)
+4. Exit
+Enter your choice: Exiting program.
