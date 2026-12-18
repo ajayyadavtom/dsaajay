@@ -1,0 +1,8 @@
+--- Enter POLY1 ---
+Enter degree of polynomial: Enter number of terms: Enter terms in decreasing order of power (coefficient power):
+--- Enter POLY2 ---
+Enter degree of polynomial: Enter number of terms: Enter terms in decreasing order of power (coefficient power):
+
+POLY1: 3x^2 + 1x^1
+POLY2: 2x^1
+POLYSUM: 3x^2 + 3x^1
