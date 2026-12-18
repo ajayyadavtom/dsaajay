@@ -1,0 +1,42 @@
+
+----- HIERARCHICAL DATA (BST) MENU -----
+1. Insert Key
+2. Display All (Inorder Traversal)
+3. Search for a Key
+4. Exit
+Enter your choice: Enter key to insert: Key inserted.
+
+----- HIERARCHICAL DATA (BST) MENU -----
+1. Insert Key
+2. Display All (Inorder Traversal)
+3. Search for a Key
+4. Exit
+Enter your choice: Enter key to insert: Key inserted.
+
+----- HIERARCHICAL DATA (BST) MENU -----
+1. Insert Key
+2. Display All (Inorder Traversal)
+3. Search for a Key
+4. Exit
+Enter your choice: Enter key to insert: Key inserted.
+
+----- HIERARCHICAL DATA (BST) MENU -----
+1. Insert Key
+2. Display All (Inorder Traversal)
+3. Search for a Key
+4. Exit
+Enter your choice: Data in sorted order: 30 50 70 
+
+----- HIERARCHICAL DATA (BST) MENU -----
+1. Insert Key
+2. Display All (Inorder Traversal)
+3. Search for a Key
+4. Exit
+Enter your choice: Enter key to search: Key 40 not found.
+
+----- HIERARCHICAL DATA (BST) MENU -----
+1. Insert Key
+2. Display All (Inorder Traversal)
+3. Search for a Key
+4. Exit
+Enter your choice: Exiting program.
