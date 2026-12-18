@@ -1,0 +1,2 @@
+Enter infix expression (no spaces): Expression is valid.
+Postfix expression: ab+c*
