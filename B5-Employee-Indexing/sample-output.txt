@@ -1,0 +1,37 @@
+
+----- EMPLOYEE RECORD MENU -----
+1. Add Employee
+2. Search Employee by Emp No
+3. Remove Employee by Emp No
+4. Display Employees by Department
+5. Exit
+Enter your choice: Enter Emp No: Enter Name: Enter Designation: Enter Department: Employee added.
+
+----- EMPLOYEE RECORD MENU -----
+1. Add Employee
+2. Search Employee by Emp No
+3. Remove Employee by Emp No
+4. Display Employees by Department
+5. Exit
+Enter your choice: Enter Emp No to search: Emp No     : 101
+Name       : Ravi
+Designation: Professor
+Department : CSE
+
+----- EMPLOYEE RECORD MENU -----
+1. Add Employee
+2. Search Employee by Emp No
+3. Remove Employee by Emp No
+4. Display Employees by Department
+5. Exit
+Enter your choice: Enter Department to display: 
+EmpNo   Name           Designation    Department     
+101     Ravi           Professor      CSE            
+
+----- EMPLOYEE RECORD MENU -----
+1. Add Employee
+2. Search Employee by Emp No
+3. Remove Employee by Emp No
+4. Display Employees by Department
+5. Exit
+Enter your choice: Exiting program.
