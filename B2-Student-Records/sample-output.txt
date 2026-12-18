@@ -1,0 +1,37 @@
+
+----- STUDENT RECORD MENU -----
+1. Add Student Record
+2. View All Student Records
+3. Display Records by Semester
+4. Insert Student After a Given Name
+5. Delete Student Record (by USN or Name)
+6. Exit
+Enter your choice: Enter USN: Enter Name: Enter Semester (1-8): Enter Department: 
+----- STUDENT RECORD MENU -----
+1. Add Student Record
+2. View All Student Records
+3. Display Records by Semester
+4. Insert Student After a Given Name
+5. Delete Student Record (by USN or Name)
+6. Exit
+Enter your choice: Invalid choice.
+
+----- STUDENT RECORD MENU -----
+1. Add Student Record
+2. View All Student Records
+3. Display Records by Semester
+4. Insert Student After a Given Name
+5. Delete Student Record (by USN or Name)
+6. Exit
+Enter your choice: 
+USN         Name           Sem   Department     
+1BCS001     Rahul          3     CS             
+
+----- STUDENT RECORD MENU -----
+1. Add Student Record
+2. View All Student Records
+3. Display Records by Semester
+4. Insert Student After a Given Name
+5. Delete Student Record (by USN or Name)
+6. Exit
+Enter your choice: Exiting program.
