@@ -1,0 +1,35 @@
+
+----- PRINTER QUEUE MENU -----
+1. Add Print Job
+2. Process Print Job
+3. Display Waiting Jobs Count
+4. Exit
+Enter your choice: Enter Job ID to add: Job 101 added to Printer Queue.
+
+----- PRINTER QUEUE MENU -----
+1. Add Print Job
+2. Process Print Job
+3. Display Waiting Jobs Count
+4. Exit
+Enter your choice: Enter Job ID to add: Job 102 added to Printer Queue.
+
+----- PRINTER QUEUE MENU -----
+1. Add Print Job
+2. Process Print Job
+3. Display Waiting Jobs Count
+4. Exit
+Enter your choice: Number of print jobs waiting: 2
+
+----- PRINTER QUEUE MENU -----
+1. Add Print Job
+2. Process Print Job
+3. Display Waiting Jobs Count
+4. Exit
+Enter your choice: Processing Job 101 from Printer Queue.
+
+----- PRINTER QUEUE MENU -----
+1. Add Print Job
+2. Process Print Job
+3. Display Waiting Jobs Count
+4. Exit
+Enter your choice: Exiting program.
