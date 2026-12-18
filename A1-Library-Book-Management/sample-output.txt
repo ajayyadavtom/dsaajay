@@ -1,0 +1,14 @@
+Enter number of books: 
+Enter Book 1 details
+ID: Title: Author: Price: 
+Enter Book 2 details
+ID: Title: Author: Price: 
+===== LIBRARY MENU =====
+1. Add Book
+2. Display Books
+3. Search Book
+4. Issue Book
+5. Return Book
+6. Exit
+Enter choice: 
+Thank you!
