@@ -1,0 +1,33 @@
+
+----- CITY CONNECTIVITY MENU -----
+1. Create Graph
+2. Display Graph
+3. Print Reachable Cities from a Given City
+4. Check Connectivity Between Two Cities
+5. Exit
+Enter your choice: Enter number of cities: Enter name of city 1: Enter name of city 2: Enter name of city 3: Enter name of city 4: Enter name of city 5: Enter number of roads: Enter each road as two city numbers (1 to 5):
+Graph created.
+
+----- CITY CONNECTIVITY MENU -----
+1. Create Graph
+2. Display Graph
+3. Print Reachable Cities from a Given City
+4. Check Connectivity Between Two Cities
+5. Exit
+Enter your choice: Enter city name: City not found.
+
+----- CITY CONNECTIVITY MENU -----
+1. Create Graph
+2. Display Graph
+3. Print Reachable Cities from a Given City
+4. Check Connectivity Between Two Cities
+5. Exit
+Enter your choice: Enter first city name: Enter second city name: A and D are connected.
+
+----- CITY CONNECTIVITY MENU -----
+1. Create Graph
+2. Display Graph
+3. Print Reachable Cities from a Given City
+4. Check Connectivity Between Two Cities
+5. Exit
+Enter your choice: Exiting program.
