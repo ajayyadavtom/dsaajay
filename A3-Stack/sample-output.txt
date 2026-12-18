@@ -1,0 +1,37 @@
+
+----- STACK MENU -----
+1. Push
+2. Pop
+3. Display Stack
+4. Exit
+Enter your choice: Enter value to push: 10 pushed onto stack.
+
+----- STACK MENU -----
+1. Push
+2. Pop
+3. Display Stack
+4. Exit
+Enter your choice: Enter value to push: 20 pushed onto stack.
+
+----- STACK MENU -----
+1. Push
+2. Pop
+3. Display Stack
+4. Exit
+Enter your choice: Stack elements (top to bottom):
+20
+10
+
+----- STACK MENU -----
+1. Push
+2. Pop
+3. Display Stack
+4. Exit
+Enter your choice: 20 popped from stack.
+
+----- STACK MENU -----
+1. Push
+2. Pop
+3. Display Stack
+4. Exit
+Enter your choice: Exiting program.
